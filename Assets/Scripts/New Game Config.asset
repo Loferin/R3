@@ -1,0 +1,27 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f3c1c36d1ab78dd46a1c0c150156bb93, type: 3}
+  m_Name: New Game Config
+  m_EditorClassIdentifier: Assembly-CSharp::GameConfig
+  atomicStartHp: 100
+  atomicStartMedkits: 3
+  atomicHealAmount: 25
+  atomicLowHpPercent: 0.3
+  statusStartHp: 100
+  statusStartMana: 50
+  statusStartCoins: 10
+  spellManaCost: 20
+  spellDamage: 15
+  statusLowHpPercent: 0.25
+  spellCooldownSeconds: 3
+  normalColor: {r: 1, g: 1, b: 1, a: 1}
+  warningColor: {r: 1, g: 0.35, b: 0.35, a: 1}
